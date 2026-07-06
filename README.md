@@ -26,6 +26,7 @@
 
 <p align="center">
   <sub>
+    Windows: <a href="https://github.com/ArioMoniri/refchecker/releases/latest/download/RefChecker-windows-x64-setup.exe">guided .exe installer</a> ·
     Linux: <a href="https://github.com/ArioMoniri/refchecker/releases/latest/download/RefChecker-linux-x64.AppImage">.AppImage</a> ·
     <a href="https://github.com/ArioMoniri/refchecker/releases/latest/download/RefChecker-linux-x64.deb">.deb</a> ·
     <a href="https://github.com/ArioMoniri/refchecker/releases/latest">all builds</a>
@@ -207,6 +208,10 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -e ".[llm,webui]"
 pip install -r requirements-dev.txt                  # pytest, playwright, etc.
 ```
+
+### Windows desktop installer
+
+For non-technical Windows users, use the desktop `RefChecker-windows-x64-setup.exe` release. It bundles the Python runtime and web app backend, launches the RefChecker UI locally, and adds a **RefChecker** Start Menu entry.
 
 **Requirements:** Python 3.11+. Node.js 20.19+ is only needed for Web UI frontend development.
 

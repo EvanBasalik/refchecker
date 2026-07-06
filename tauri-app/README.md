@@ -50,10 +50,22 @@ npm run tauri dev
 npm run tauri build
 ```
 
+### Windows EXE installer
+
+On Windows, build the PyInstaller sidecar first, then generate the NSIS installer:
+
+```powershell
+scripts\build-sidecar.ps1
+npm ci
+npm run build:windows-exe
+```
+
+The generated `*-setup.exe` bundles the Python runtime and backend sidecar, launches the RefChecker desktop app without requiring a separate Python install, and creates a Start Menu entry under **RefChecker** for non-technical users.
+
 Outputs:
 
 - macOS: `src-tauri/target/release/bundle/dmg/RefChecker_*.dmg` and `.app`
-- Windows: `src-tauri/target/release/bundle/msi/RefChecker_*.msi`
+- Windows: `src-tauri/target/release/bundle/{msi,nsis}/` including `RefChecker_*_x64-setup.exe`
 - Linux: `src-tauri/target/release/bundle/{deb,appimage}/`
 
 ## Signing & notarization
